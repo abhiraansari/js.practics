@@ -1,36 +1,21 @@
 // Question 1
-alert(username);
+alert("hello world");
 // Question 2
-var myName="your full name";
+alert("welcome to website)";
 // Question 3
-var message;
-alert(message);
+alert("Wellcome to javascript)");
 // Question 4
-var studentName="jhone doe";
-var studentage="15 years old";
-var studentcourse="Certificate in web and mobile application development";
-
-alert(studentName);
-alert(studentage);
-alert(studentcourse);
-
+alert("Welcome to js land...\nhappy coding)");
 // Question 5
-var pizza=
-"PIZZA\nPIZZ\nPIZ\nPI\nP";
-alert(pizza);
+console.log("hello...i can run js");
 // Question 6
-var email="john.doe@example.com";
-alert("My email name is " + email);
-
+var username;
+var myName=("your full name");
 // Question 7
-var book="A smarter way to learn JavaScript";
-alert("I am trying to learn from the book " + book);
-
+var message;
+message=("hello world");
+alert(message);
 // Question 8
-document.body.innerHTML="<h1>Yah! I can write HTML content through JavaScript</h1>";
+alert
 
-// Question 9
-/var design=
-"▬▬▬▬▬▬▬▬▬ஜ۩۞۩ஜ▬▬▬▬▬▬▬▬▬";
-alert(design);
-document.body.innerHTML=design;
+
