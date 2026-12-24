@@ -1,23 +1,32 @@
 // Question 1
-var age = 15;
-alert("I am " + age + " years old");
+var firstName, lastName, age;
 
 
 // Question 2
-var numberOfVisits = 14;
-alert("You have visited this site " + numberOfVisits + " times");
+
+// 5 Legal Variable Names
+var name;
+var userName;
+var $price;
+var _age;
+var myVariable;
+
+// 5 Illegal Variable Names
+// 1. 2name
+// 2. user-name
+// 3. user name
+// 4. my.name
+// 5. var
 
 
 // Question 3
-var birthYear = 1990;
 
-document.write("My birth year is " + birthYear);
-document.write("<br>Data type of my declared variable is " + typeof birthYear);
+document.write("<h2>Rules for naming JS variables</h2>");
 
+document.write("<br>Variable names can only contain letters, numbers, $ and _. For example: $my_1stVariable");
 
-// Question 4
-var visitorName = "John Doe";
-var productTitle = "T-shirt";
-var quantity = 5;
+document.write("<br>Variable names must begin with a letter, $ or _. For example: $name, _name or name");
 
-document.write("<br><br>" + visitorName + " ordered " + quantity + " " + productTitle + "(s) on XYZ Clothing store");
+document.write("<br>Variable names are case sensitive");
+
+document.write("<br>Variable names should not be JS keywords");
